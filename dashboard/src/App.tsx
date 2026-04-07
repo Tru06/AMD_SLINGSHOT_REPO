@@ -8,10 +8,9 @@ function App() {
       <MainLayout>
         <div className="p-6">
           <header className="mb-8">
-            <h1 className="text-3xl font-bold tracking-tight">Health Dashboard</h1>
-            <p className="text-textMuted mt-1">Real-time health monitoring & insights</p>
+            <h1 className="text-3xl font-bold tracking-tight">Agent Manager</h1>
+            <p className="text-textMuted mt-1">Enterprise Real-Time Agent Monitoring</p>
           </header>
-          
           <main>
             <DashboardGrid />
           </main>

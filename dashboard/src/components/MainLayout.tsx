@@ -1,25 +1,22 @@
 import React from 'react';
-import { Activity, Bell, FileText, HeartPulse, Settings, User } from 'lucide-react';
+import { Server, Activity, Terminal, Database, Bell, Settings } from 'lucide-react';
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex bg-background h-screen overflow-hidden">
-      {/* Sidebar */}
       <aside className="w-64 bg-panel/50 border-r border-white/5 flex flex-col pt-6 hidden md:flex">
         <div className="flex items-center px-6 mb-12">
-          <HeartPulse className="text-primary w-8 h-8 mr-3" />
-          <span className="text-xl font-bold tracking-wider text-white">VITALITY</span>
+          <Server className="text-primary w-8 h-8 mr-3" />
+          <span className="text-xl font-bold tracking-wider text-white">AGENT OS</span>
         </div>
         <nav className="flex-1 px-4 space-y-2">
-          <NavItem icon={<Activity />} label="Dashboard" active />
-          <NavItem icon={<FileText />} label="History" />
-          <NavItem icon={<Bell />} label="Alerts" badge={2} />
-          <NavItem icon={<User />} label="Profile" />
+          <NavItem icon={<Activity />} label="Live Dashboard" active />
+          <NavItem icon={<Terminal />} label="Agent Logs" />
+          <NavItem icon={<Database />} label="Datastores" />
+          <NavItem icon={<Bell />} label="Alerts" badge={5} />
           <NavItem icon={<Settings />} label="Settings" />
         </nav>
       </aside>
-
-      {/* Main Content Area */}
       <main className="flex-1 overflow-y-auto">
         {children}
       </main>
